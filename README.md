@@ -5,7 +5,7 @@ A $25 DIY digital gauge cluster for sim racing. An ESP32 and a 2.8" touchscreen 
 
 **A $25 DIY digital gauge cluster for sim racing.** An ESP32 and a 2.8" touchscreen that shows live speed, gear, RPM, shift lights, lap times and more from SimHub. Built for the Moza R5, works with any wheelbase.
 
-![SimDash v1 on a Moza R5](docs/images/simdash-v1.jpg)
+![SimDash v1 on a Moza R5](IMG_0849.mov)
 <!-- Replace with a real photo or GIF of the dash reacting in game -->
 
 > **Status: v1 (working, ugly, done).** Live data from Assetto Corsa via SimHub. Updates land in [CHANGELOG.md](CHANGELOG.md).
